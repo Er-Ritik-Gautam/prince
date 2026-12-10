@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sikkim Skill University</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <!-- Top Bar -->
+        <div id="right">
+            <nav>
+                <ul>
+                    <li><a href="#">Convocation</a></li>
+                    <li><a href="#">Convocation Gallery</a></li>
+                    <li><a href="#">Pay After Placement</a></li>
+                    <li style="background-color: aliceblue;"><a href="#">Student Login <span>&#9660;</span></a></li>
+                    <li style="background-color: aliceblue;"><a href="#">Login</a></li>
+                    <li style="background-color: aliceblue;"><a href="#">Colleges</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <!-- Main Logo & Navigation -->
+        <div class="first">
+            <div>
+                <img src="imageinsikkim/logo.jpg" alt="Sikkim Skill University Logo" height="60px" width="150px">
+            </div>
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+            <div class="navbar">
+                <ul>
+                    <li class="about"><a href="#">About Us <span>&#9660;</span></a>
+                        <ul>
+                            <li><a href="About.html">About Us</a></li>
+                            <li><a href="AboutViceChancellorMessage.html">Vice Chancellor's Message</a></li>
+                            <li><a href="RagistrarMwssage.html">Registrar Message</a></li>
+                            <li><a href="#">Vision & Mission</a></li>
+                            <li><a href="#">University Committee</a></li>
+                        </ul>
+                    </li>
+                    <li class="about"><a href="#">Programmes <span>&#9660;</span></a>
+                        <ul>
+                            <li><a href="#">Faculty of Humanities & Social Sciences</a></li>
+                            <li><a href="#">Faculty Commerce & Management</a></li>
+                            <li><a href="#">Faculty of Yoga & Naturopathy</a></li>
+                            <li><a href="#">Faculty of Agriculture Sciences</a></li>
+                            <li><a href="#">Faculty of Fire & Safety</a></li>
+                            <li><a href="#">Faculty of Computer Application</a></li>
+                            <li><a href="#">Faculty Library & Information Sciences</a></li>
+                            <li><a href="#">Faculty of Engineering & Technology</a></li>
+                            <li><a href="#">Faculty of Allied & Healthcare Sciences</a></li>
+                            <li><a href="#">Faculty of Animation & Multimedia</a></li>
+                            <li><a href="#">Faculty of Hotel Management</a></li>
+                        </ul>
+                    </li>
+                    <li class="about"><a href="#">Vocational</a></li>
+                    <li class="about"><a href="#">Research</a></li>
+                    <li class="about"><a href="#">Admissions <span>&#9660;</span></a>
+                        <ul>
+                            <li><a href="#">Admission Form</a></li>
+                            <li><a href="#">Online Admission Application</a></li>
+                            <li><a href="#">List of Documents</a></li>
+                            <li><a href="#">Fee Structure</a></li>
+                            <li><a href="#">Downloads</a></li>
+                        </ul>
+                    </li>
+                    <li class="about"><a href="#">Recognition <span>&#9660;</span></a>
+                        <ul>
+                            <li><a href="#">University Grants Commission (UGC)</a></li>
+                            <li><a href="#">University Gazette</a></li>
+                            <li><a href="#">Association of Indian Universities (AIU)</a></li>
+                            <li><a href="#">Bar Council of India (BCI)</a></li>
+                            <li><a href="#">Pharmacy Council of India (PCI)</a></li>
+                            <li><a href="#">ISO Certification</a></li>
+                        </ul>
+                    </li>
+                    <li class="about"><a href="#">Student Zone <span>&#9660;</span></a>
+                        <ul>
+                            <li><a href="#">Student Grievance Redressal Cell</a></li>
+                            <li><a href="#">Alumni Association</a></li>
+                            <li><a href="#">Health Facilities</a></li>
+                            <li><a href="#">Socio-Economic Disadvantage Group (SEDG)</a></li>
+                            <li><a href="#">Facilities for Differently-abled</a></li>
+                            <li><a href="#">Equal Opportunity Cell</a></li>
+                            <li><a href="#">Examination Policy</a></li>
+                            <li><a href="#">E-Library</a></li>
+                            <li><a href="#">Students Gallery</a></li>
+                            <li><a href="#">Sports Activity</a></li>
+                            <li><a href="#">Academic Calendar</a></li>
+                            <li><a href="#">Create ABC / APAAR ID</a></li>
+                        </ul>
+                    </li>
+                    <li class="about"><a href="#">Placement <span>&#9660;</span></a>
+                        <ul>
+                            <li><a href="#">Training & Placement Cell</a></li>
+                        </ul>
+                    </li>
+                    <li class="about"><a href="#">Life @ SSU <span>&#9660;</span></a>
+                        <ul>
+                            <li><a href="#">Campus Life</a></li>
+                            <li><a href="#">Computer Lab</a></li>
+                            <li><a href="#">Hostel Details</a></li>
+                            <li><a href="#">Transportation</a></li>
+                            <li><a href="#">Conference/Seminar</a></li>
+                            <li><a href="#">Location</a></li>
+                        </ul>
+                    </li>
+                    <li class="about"><a href="#">Career</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Announcement Bar -->
+        <article class="second">
+            <p>Announcement: </p>
+            <marquee behavior="scroll" direction="left" class="markq">
+                Admission Open : 2026-2027 | B.Com | B.Sc | BCA | B.Tech | D.Pharm | B.Pharm | LLB | Diploma | MBA | MCA
+                | MA @ +91 9616565995
+            </marquee>
+        </article>
+    </header>
+
+    <main id="main">
+        <!-- Banner Section -->
+        <section class="sec1">
+            <img src="imageinsikkim/scrolimg.jpg" id="move-img" alt="University Banner">
+        </section>
+
+        <!-- About Section -->
+        <section class="sec2">
+            <article class="sec2at1">
+                <button>Official Notices</button>
+                <div>
+                    <p>Special Scholarships for Army Defence Personnel</p>
+                </div>
+            </article>
+
+            <div class="sec2div2">
+                <div>
+                    <img src="imageinsikkim/collegephoto.jpg" alt="College Campus">
+                </div>
+                <div class="sec2child">
+                    <h2>About Sikkim Skill University</h2><br>
+                    <p><strong>Transforming Education Through Skills, Innovation, and Industry Integration: </strong>
+                        Sikkim Skill University, located in the serene and progressive state of Sikkim, is a pioneering
+                        institution committed to transforming the higher education landscape through skill-based,
+                        vocational, and industry-integrated learning. Established in alignment with the National
+                        Education Policy <strong>(NEP 2020) and the Sikkim India Mission</strong>, the University is
+                        driven by a vision to empower learners with practical knowledge and professional growth.</p><br>
+                    <button>Read More</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Programs & Courses -->
+        <section>
+            <article class="degree">
+                <div class="dgofdiv">
+                    <img src="imageinsikkim/bachelor.jpg" alt="Bachelor Degree"><br><br>
+                    <h2>Bachelor Degree</h2><br>
+                    <p>A Bachelor Degree from Sikkim Skill University is a qualification that the world will recognise.
+                    </p><br>
+                    <h4><a href="#">Learn More</a></h4>
+                </div>
+                <div class="dgofdiv">
+                    <img src="imageinsikkim/Masters.jpg" alt="Master Degree"><br><br>
+                    <h2>Master Degree</h2><br>
+                    <p>We give our master's students excellence in teaching and the very best learning environments.</p>
+                    <br>
+                    <h4><a href="#">Learn More</a></h4>
+                </div>
+                <div class="dgofdiv">
+                    <img src="imageinsikkim/Researchdegree.jpg" alt="Research Degree"><br><br>
+                    <h2>Research Degree</h2><br>
+                    <p>Embarking on a research program means joining a vibrant community of scholars.</p><br>
+                    <h4><a href="#">Learn More</a></h4>
+                </div>
+                <div class="dgofdiv">
+                    <img src="imageinsikkim/Private.jpg" alt="Private Students"><br><br>
+                    <h2>Private Students</h2><br>
+                    <p>Pursue a university-level education with the flexibility to study from anywhere.</p><br>
+                    <h4><a href="#">Learn More</a></h4>
+                </div>
+            </article>
+
+            <!-- Course Categories -->
+            <article class="Explore">
+                <p>Courses Categories</p>
+                <h1>Explore Top Categories</h1>
+
+                <div class="ExploreTop">
+                    <div class="box12">
+                        <h4>Computer Science</h4>
+                        <img src="imageinsikkim/Categories-1.jpg" alt="Computer Science">
+                        <p>B.Sc | B.Sc(Hons) | M.Sc</p><br>
+                        <button>Apply Now</button>
+                    </div>
+                    <div class="box12">
+                        <h4>Engineering</h4>
+                        <img src="imageinsikkim/Categories-2.jpg" alt="Engineering">
+                        <p>Diploma | BCA | MCA</p><br>
+                        <button>Apply Now</button>
+                    </div>
+                    <div class="box12">
+                        <h4>Agriculture</h4>
+                        <img src="imageinsikkim/Categories-3.jpg" alt="Agriculture">
+                        <p>Diploma | B.Sc (Hons) | M.Sc</p><br>
+                        <button>Apply Now</button>
+                    </div>
+                    <div class="box12">
+                        <h4>Arts & Humanities</h4>
+                        <img src="imageinsikkim/Categories-4.jpg" alt="Arts & Humanities">
+                        <p>BA | MA | MPES</p><br>
+                        <button>Apply Now</button>
+                    </div>
+                </div>
+
+                <div class="ExploreTop">
+                    <div class="box12">
+                        <h4>Fashion & Design</h4>
+                        <img src="imageinsikkim/Categories-6.jpg" alt="Fashion Design">
+                        <p>Certificate | PG Diploma | BA | MA</p><br>
+                        <button>Apply Now</button>
+                    </div>
+                    <div class="box12">
+                        <h4>Library Science</h4>
+                        <img src="imageinsikkim/Categories-7.jpg" alt="Library Science">
+                        <p>D.Lib | B.Lib | M.Lib</p><br>
+                        <button>Apply Now</button>
+                    </div>
+                    <div class="box12">
+                        <h4>Management</h4>
+                        <img src="imageinsikkim/Categories-8.jpg" alt="Management">
+                        <p>B.Com | M.Com | BBA | MBA</p><br>
+                        <button>Apply Now</button>
+                    </div>
+                    <div class="box12">
+                        <h4>Law</h4>
+                        <img src="imageinsikkim/Categories-9.jpg" alt="Law">
+                        <p>BA + LL.B | LL.B | LL.M</p><br>
+                        <button>Apply Now</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- PhD Admission Banner -->
+            <article class="AphdAdd">
+                <div class="phdAdd">
+                    <h4>Ph.D. Admission</h4><br>
+                    <div class="phd2000">
+                        <h1>Ph.D. Admission - 2026</h1><br>
+                        <p>An aspirant who wants to pursue study and research leading to Doctor of Philosophy (Ph.D.)
+                            must apply here.</p><br>
+                    </div>
+                    <img src="imageinsikkim/ssu-phd-proccess-img.jpg" alt="Ph.D. Process"><br><br>
+                    <button>Apply Now</button>
+                </div>
+            </article>
+
+            <!-- B.Voc Section -->
+            <article class="bachelor">
+                <div>
+                    <h4>Certificate Courses</h4><br>
+                    <h1>BACHELOR OF VOCATIONAL STUDIES (B.VOC)</h1><br>
+                    <p>Focusing on job-specific skills rather than providing only broad-based education.</p><br>
+                    <button>Apply for Admission</button>
+                </div>
+                <div>
+                    <img src="imageinsikkim/bachelorImage.jpg" alt="Vocational Studies">
+                </div>
+            </article>
+        </section>
+
+        <!-- Campus Life -->
+        <section class="campus">
+            <div>
+                <h3>Our Campus</h3>
+                <h1>Why Choose Us</h1>
+            </div>
+            <article>
+                <div class="campusBox">
+                    <div class="campusDiv">
+                        <img src="imageinsikkim/campusImage/campus1.jpg" alt="International Students">
+                        <div>
+                            <h3>International Students</h3><br>
+                            <p>World-class facilities designed to enhance your academic and personal experience.</p>
+                        </div>
+                    </div>
+                    <div class="campusDiv">
+                        <img src="imageinsikkim/campusImage/campus2.jpg" alt="Sports">
+                        <div>
+                            <h3>Sports</h3><br>
+                            <p>Training programs available for students wishing to pursue sports professionally.</p>
+                        </div>
+                    </div>
+                    <div class="campusDiv">
+                        <img src="imageinsikkim/campusImage/campus3.jpg" alt="Campus Life">
+                        <div>
+                            <h3>Campus Life</h3><br>
+                            <p>Engaging activities, cultural festivals, and student clubs.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article>
+                <div class="campusBox">
+                    <div class="campusDiv">
+                        <img src="imageinsikkim/campusImage/campus1.jpg" alt="International Students">
+                        <div>
+                            <h3>International Students</h3><br>
+                            <p>World-class facilities designed to enhance your academic and personal experience.</p>
+                        </div>
+                    </div>
+                    <div class="campusDiv">
+                        <img src="imageinsikkim/campusImage/campus2.jpg" alt="Sports">
+                        <div>
+                            <h3>Sports</h3><br>
+                            <p>Training programs available for students wishing to pursue sports professionally.</p>
+                        </div>
+                    </div>
+                    <div class="campusDiv">
+                        <img src="imageinsikkim/campusImage/campus3.jpg" alt="Campus Life">
+                        <div>
+                            <h3>Campus Life</h3><br>
+                            <p>Engaging activities, cultural festivals, and student clubs.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article>
+                <div class="campusBox">
+                    <div class="campusDiv">
+                        <img src="imageinsikkim/campusImage/campus1.jpg" alt="International Students">
+                        <div>
+                            <h3>International Students</h3><br>
+                            <p>World-class facilities designed to enhance your academic and personal experience.</p>
+                        </div>
+                    </div>
+                    <div class="campusDiv">
+                        <img src="imageinsikkim/campusImage/campus2.jpg" alt="Sports">
+                        <div>
+                            <h3>Sports</h3><br>
+                            <p>Training programs available for students wishing to pursue sports professionally.</p>
+                        </div>
+                    </div>
+                    <div class="campusDiv">
+                        <img src="imageinsikkim/campusImage/campus3.jpg" alt="Campus Life">
+                        <div>
+                            <h3>Campus Life</h3><br>
+                            <p>Engaging activities, cultural festivals, and student clubs.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article>
+                <div class="campusBox">
+                    <div class="campusDiv">
+                        <img src="imageinsikkim/campusImage/campus1.jpg" alt="International Students">
+                        <div>
+                            <h3>International Students</h3><br>
+                            <p>World-class facilities designed to enhance your academic and personal experience.</p>
+                        </div>
+                    </div>
+                    <div class="campusDiv">
+                        <img src="imageinsikkim/campusImage/campus2.jpg" alt="Sports">
+                        <div>
+                            <h3>Sports</h3><br>
+                            <p>Training programs available for students wishing to pursue sports professionally.</p>
+                        </div>
+                    </div>
+                    <div class="campusDiv">
+                        <img src="imageinsikkim/campusImage/campus3.jpg" alt="Campus Life">
+                        <div>
+                            <h3>Campus Life</h3><br>
+                            <p>Engaging activities, cultural festivals, and student clubs.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- Steps Section -->
+        <section class="step">
+            <h1>Begin Your Future at Sikkim Skill University</h1><br>
+            <article class="stepArt">
+                <div class="stepBox">
+                    <h3>STEP 1</h3>
+                    <h4>Application</h4><br>
+                    <p>Fill the online application form with the required details.</p>
+                </div>
+                <div class="stepBox">
+                    <h3>STEP 2</h3>
+                    <h4>Verification</h4><br>
+                    <p>Document verification by the administration.</p>
+                </div>
+                <div class="stepBox">
+                    <h3>STEP 3</h3>
+                    <h4>Fee Payment</h4><br>
+                    <p>Complete payment process to confirm seat.</p>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <section class="footsec1">
+            <article class="footart">
+                <div>
+                    <h2>Quick Contact</h2><br>
+                    <div class="footdiv">
+                        <h5>Campus</h5>
+                        <p><strong>Sikkim Skill University</strong><br>Namthang Bazar Post Office:<br>Namthang District
+                            South Sikkim<br>Sikkim - 727132 India</p>
+                    </div>
+                    <div class="footdiv">
+                        <h5>Tollfree:</h5>
+                        <p><a href="#">+91 9616565995</a></p>
+                    </div>
+                    <div class="footdiv">
+                        <h5>Mail Support</h5>
+                        <p><a href="#">info@ssu.ac.in</a></p>
+                    </div>
+                    <div class="social-icons">
+                        <a href="#" class="facebook"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="whatsapp"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="#" class="youtube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="quick-links">
+                    <h2>About</h2><br>
+                    <h4><a href="#">Download eProsoectus</a></h4>
+                    <h4><a href="#">UGC Public Self Disclosure</a></h4>
+                    <h4><a href="#">Admission Procedure</a></h4>
+                    <h4><a href="#">UGC Proform</a></h4>
+                    <h4><a href="#">SSU Act & Statutes</a></h4>
+                    <h4><a href="#">Admission Policy</a></h4>
+                    <h4><a href="#">Document Verification</a></h4>
+                    <h4><a href="#">Cancel & Fees Refound</a></h4>
+                    <h4><a href="#">SSU Ombudsperson</a></h4>
+                    <h4><a href="#">International Collaboration</a></h4>
+                    <h4><a href="#">Academic Collaboration</a></h4>
+                    <h4><a href="#">Institution Development Plan</a></h4>
+                    <h4><a href="#">Cell & UGC Committee</a></h4>
+                </div>
+
+                <div class="quick-links">
+                    <h2>Our Program</h2><br>
+                    <h4><a href="#">Humanities & Social Sciences</a></h4>
+                    <h4><a href="#">Commerce & Management</a></h4>
+                    <h4><a href="#">Yoga & Naturopathy</a></h4>
+                    <h4><a href="#">Agiriculture Science</a></h4>
+                    <h4><a href="#">Fire & Sefety</a></h4>
+                    <h4><a href="#">Journalism & Mass Media</a></h4>
+                    <h4><a href="#">Computer Application & IT</a></h4>
+                    <h4><a href="#">Library & Information Science</a></h4>
+                    <h4><a href="#">Engineering & Technology</a></h4>
+                    <h4><a href="#">Allied & Healthcare Science</a></h4>
+                    <h4><a href="#">Animation & Multimedia</a></h4>
+                    <h4><a href="#">Foreign & Indian Languages</a></h4>
+                    <h4><a href="#">Hotel Management</a></h4>
+                    <h4><a href="#">Legal Studies</a></h4>
+                    <h4><a href="#">Pharmacy</a></h4>
+                    <h4><a href="#">Research & Development</a></h4>
+                </div>
+
+                <div class="quick-links">
+                    <h2>Quick Links</h2><br>
+                    <h4><a href="#">Online Counselling</a></h4>
+                    <h4><a href="#">Public Notice</a></h4>
+                    <h4><a href="#">External REgistration</a></h4>
+                    <h4><a href="#">News & Events</a></h4>
+                    <h4><a href="#">SkillAdvance WEIP</a></h4>
+                    <h4><a href="#">Apprenticeship Program</a></h4>
+                    <h4><a href="#">Fee Confirmation</a></h4>
+                    <h4><a href="#">Training Partner</a></h4>
+                    <h4><a href="#">Code of Conduct</a></h4>
+                    <h4><a href="#">Academic Leadership</a></h4>
+                    <h4><a href="#">Pre University</a></h4>
+                    <h4><a href="#">Feedback form</a></h4>
+                    <h4><a href="#">Support</a></h4>
+                    <h4><a href="#">RTI</a></h4>
+                </div>
+            </article>
+        </section>
+
+        <section class="footsec2">
+            <div>
+                <p><strong>Sikkim Skill University</strong> invites applications for the Academic Session 2026 across
+                    undergraduate, postgraduate, diploma, and research programs.</p>
+            </div>
+        </section>
+
+        <section class="footsec3">
+            <div>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Refund Policy</a></li>
+                    <li><a href="#">Disclaimer</a></li>
+                </ul>
+            </div>
+        </section>
+    </footer>
+
+
+
+
+
+
+<script>
+function toggleMenu() {
+    const navbar = document.querySelector(".navbar");
+    navbar.classList.toggle("active");
+
+
+    function toggleMenu() {
+    document.querySelector(".navbar").classList.toggle("active");
+}
+
+document.querySelectorAll(".navbar > ul > li").forEach(function(item) {
+
+    const submenu = item.querySelector(":scope > ul");
+
+    if (submenu) {
+
+        const link = item.querySelector(":scope > a");
+
+        link.addEventListener("click", function(e) {
+
+            if (window.innerWidth <= 767) {
+
+                e.preventDefault();
+
+                item.classList.toggle("open");
+            }
+
+        });
+    }
+
+});
+}
+</script>
+</body>
+
+</html>
